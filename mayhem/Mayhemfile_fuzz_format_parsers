@@ -1,0 +1,9 @@
+project: savantenvs/pam-u2f
+target: fuzz_format_parsers
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_format_parsers/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_format_parsers
+    libfuzzer: true
+    timeout: 5
